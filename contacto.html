@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto | Recomendaciones personalizadas</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">🏨 GuateHotels</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="hoteles.html">Hoteles</a></li>
+                <li><a href="contacto.html" class="active">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="contacto-form">
+        <h1>¿Necesitas una recomendación personalizada?</h1>
+        <p>Cuéntanos tu viaje y te sugeriremos el mejor hotel en Guatemala.</p>
+        <form id="formRecomendacion">
+            <label for="nombre">Nombre completo:</label>
+            <input type="text" id="nombre" required>
+
+            <label for="email">Correo electrónico:</label>
+            <input type="email" id="email" required>
+
+            <label for="destino">Destino deseado:</label>
+            <select id="destino">
+                <option value="antigua">Antigua Guatemala</option>
+                <option value="atitlan">Lago de Atitlán</option>
+                <option value="ciudad">Ciudad de Guatemala</option>
+                <option value="peten">Petén / Tikal</option>
+                <option value="zacapa">Río Dulce / Zacapa</option>
+                <option value="otro">Otro (especificar)</option>
+            </select>
+
+            <label for="presupuesto">Presupuesto por noche (USD):</label>
+            <input type="number" id="presupuesto" placeholder="Ej: 80">
+
+            <label for="fecha">Fecha de viaje (aproximada):</label>
+            <input type="date" id="fecha">
+
+            <label for="comentarios">Comentarios adicionales:</label>
+            <textarea id="comentarios" rows="3" placeholder="Viajo en familia, necesito estacionamiento, etc."></textarea>
+
+            <button type="submit" class="btn">Enviar solicitud</button>
+        </form>
+        <div id="respuesta" class="respuesta"></div>
+    </section>
+
+    <footer>
+        <p>© 2026 GuateHotels - Recomendaciones confiables para tu viaje</p>
+    </footer>
+
+    <script src="estilo.css"></script>
+</body>
+</html>

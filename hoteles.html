@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hoteles en Guatemala | GuateHotels</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">🏨 GuateHotels</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="hoteles.html" class="active">Hoteles</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="filtros">
+        <h1>Recomendaciones de hoteles en Guatemala</h1>
+        <div class="filtros-container">
+            <select id="filtroRegion">
+                <option value="todas">Todas las regiones</option>
+                <option value="antigua">Antigua Guatemala</option>
+                <option value="atitlan">Lago de Atitlán</option>
+                <option value="ciudad">Ciudad de Guatemala</option>
+                <option value="peten">Petén / Tikal</option>
+                <option value="zacapa">Río Dulce / Zacapa</option>
+            </select>
+            <select id="filtroPrecio">
+                <option value="todos">Todos los precios</option>
+                <option value="economico">Económico (≤ $50)</option>
+                <option value="medio">Medio ($51 - $120)</option>
+                <option value="lujo">Lujo (> $120)</option>
+            </select>
+            <button id="btnFiltrar" class="btn-filtrar">Filtrar</button>
+        </div>
+    </section>
+
+    <section class="lista-hoteles" id="listaHoteles">
+        <!-- Los hoteles se cargarán desde JavaScript -->
+        <div class="loading">Cargando hoteles...</div>
+    </section>
+
+    <footer>
+        <p>© 2026 GuateHotels - Recomendaciones confiables para tu viaje</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
